@@ -1,0 +1,13 @@
+# Chặn file chứa Key bí mật
+.env
+
+# Chặn thư mục môi trường ảo (Nặng và rác)
+.venv/
+venv/
+
+# Chặn file rác của Python
+__pycache__/
+*.pyc
+
+# Chặn database tạm (nếu có)
+chroma_db_data/
